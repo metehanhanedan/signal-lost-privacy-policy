@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Static Squad Gizlilik Politikası</title>
+<style>
+  :root { color-scheme: light dark; }
+  body { font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; line-height: 1.6; max-width: 44rem; margin: 0 auto; padding: 2rem 1.25rem 4rem; }
+  h1 { font-size: 1.8rem; margin-bottom: 0.25rem; }
+  h2 { font-size: 1.15rem; margin-top: 2rem; }
+  .muted { opacity: 0.7; }
+  .contact { border: 1px solid rgba(127, 127, 127, 0.35); border-radius: 10px; padding: 0.75rem 1rem; margin: 1.5rem 0; }
+</style>
+</head>
+<body>
+
+<h1>Static Squad – Gizlilik Politikası ve Aydınlatma Metni</h1>
+<p class="muted"><strong>Son güncelleme:</strong> 8 Aralık 2026 · <a href="index.html">English</a></p>
+
+<div class="contact">
+  <strong>İletişim ve destek:</strong> <a href="mailto:veyraxis.studio@gmail.com">veyraxis.studio@gmail.com</a>
+</div>
+
+<p>Bu metin, Static Squad oyununun ("Oyun", "biz") Android cihazlarda kullanıcı bilgilerini nasıl işlediğini açıklar. 6698 sayılı Kişisel Verilerin Korunması Kanunu (KVKK) kapsamındaki aydınlatma metni yerine de geçer. İngilizce sürümle bu sürüm arasında fark olursa İngilizce sürüm esas alınır.</p>
+<p><strong>Veri sorumlusu:</strong> Metehan Hanedan (Veyraxis Studio), Türkiye. İletişim: <a href="mailto:veyraxis.studio@gmail.com">veyraxis.studio@gmail.com</a>.</p>
+
+<h2>1. Topladığımız Bilgiler</h2>
+<p>Adınızı, e-posta adresinizi, kişilerinizi, fotoğraflarınızı, kesin konumunuzu ya da başka kişisel bilgilerinizi istemeyiz; Oyunda kullanıcı hesabı yoktur.</p>
+<p>Tek oyunculu modları (Survival, Campaign, Test Area) oynamak cihazınızdan hiçbir oynanış verisi göndermez.</p>
+<p>Çevrim içi çok oyunculu menüyü (Co-op, Duel 1v1 ya da Duel 3v3) açtığınızda Oyun, oyuncuların birbirini bulup birlikte oynayabilmesi için Unity Gaming Services'e bağlanır. Bunun için şunlar işlenir:</p>
+<ul>
+  <li><strong>Rastgele bir oyuncu kimliği</strong> (Unity Authentication tarafından anonim olarak oluşturulur). Adınıza, e-posta adresinize ya da Google hesabınıza bağlı değildir.</li>
+  <li><strong>Oda verisi</strong>: oda kodu, seçtiğiniz pilot (örneğin "Spark"), hazır olup olmadığınız, dereceli puanınız (Elo) ve eşleştirme puanınız (Oyunun oyuncuları adil eşleştirmek ve bilgisayar kontrollü rakiplerin zorluğunu ayarlamak için kullandığı bir beceri sayısı). Oda verisi aynı odadaki diğer oyuncuların cihazlarına gönderilir.</li>
+  <li><strong>Bağlantı verisi</strong>: Unity Relay'in oyuncuları bağlamak için kullandığı IP adresiniz ve ağ bilgileriniz.</li>
+  <li><strong>Maç sırasındaki oynanış verisi</strong>: odadaki oyuncular arasında aktarılan hareketler, saldırılar ve maç sonuçları.</li>
+  <li><strong>Dereceli Duel liderlik tablosu</strong>: dereceli bir Duel'den sonra puanınız (Elo), seçtiğiniz pilot ve Unity'nin oluşturduğu bir oyuncu adı (örneğin "SwiftFox#1234"; gerçek adınız değil) Unity Leaderboards'a gönderilir. Bu adlar dahil tablonun üst sıraları Oyunda diğer oyunculara görünür.</li>
+</ul>
+<p>Oyunun çok oyunculu menüyü açmadan bağlandığı tek bir durum vardır: bir dereceli Duel'in sonucu daha önce gönderilemediyse (örneğin çevrim dışıydınız), Oyun bir sonraki açılışta Unity Gaming Services'e bağlanır ve bu sonucu liderlik tablosuna gönderir. Bu durumda oyuncu kimliğiniz, bağlantı veriniz ve yukarıdaki liderlik kaydı açılışta işlenir. Hiç dereceli Duel oynamadıysanız bu olmaz.</p>
+<p><strong>Satın almalar.</strong> Oyun gerçek parayla isteğe bağlı satın almalar sunar (Gem paketleri, premium Signal Pass ve eşya paketleri). Ödemeyi tamamen Google Play yapar: kart numaranızı ya da diğer ödeme bilgilerinizi hiçbir zaman almaz ve saklamayız. Fiyatları göstermek ve satın aldıklarınızı teslim etmek için Oyun, hiç satın alma yapmasanız bile her açılışta Google Play'e bağlanan Unity In-App Purchasing'i kullanır. Unity'ye göre bu bileşen şunları işler:</p>
+<ul>
+  <li><strong>Satın alma geçmişi</strong>: Oyunda hangi ürünlerin satın alındığı ve bu satın almaların işlem kimlikleri.</li>
+  <li><strong>Tanımlayıcılar</strong>: cihaz ya da diğer tanımlayıcılar ve bir kullanıcı tanımlayıcısı. Adınızı, e-posta adresinizi ya da telefon numaranızı içermez.</li>
+  <li><strong>Yaklaşık konum</strong> (ülkeniz ya da bölgeniz gibi). Yalnızca gerektiği an işlenir, saklanmaz.</li>
+  <li><strong>Tanılama verisi</strong>: satın alma bileşenine ait çökme kayıtları, tanılama ve performans verileri.</li>
+</ul>
+
+<h2>2. Oyun İlerlemesi</h2>
+<p>İlerlemeniz (çekirdekler, gem, hurda, sandıklar, pilotlar, yükseltmeler, Signal Pass, görevler, dereceli puan ve ayarlar) cihazınızdaki bir dosyaya kaydedilir. Satın aldığınız eşyalar ve para birimleri bu ilerlemenin parçasıdır; bir satın almanın iki kez teslim edilmesini önleyen kısa bir son işlem kimlikleri listesi de buna dahildir. Bu dosya bize gönderilmez ve bizde kopyası yoktur. Oyunu kaldırmak ya da uygulama verilerini temizlemek, satın aldığınız eşyalar dahil bu ilerlemeyi cihazınızdan siler.</p>
+<p>Oyun Android'in yerleşik yedeklemesini kapatmaz. Google hesabınızda cihaz yedeklemesi açıksa Android, Oyunun kayıtlı verisini Google'ın kendi Google hesabınız altında sakladığı cihaz yedeğine ekleyebilir ve Oyunu yeniden yüklediğinizde ya da yeni bir cihaz kurduğunuzda geri getirebilir. Bu yedeğe erişemeyiz. Yedeklemeyi Android ve Google hesabı ayarlarından kapatabilir ya da cihaz yedeğinizi silebilirsiniz. Bkz. <a href="https://policies.google.com/privacy">Google Gizlilik Politikası</a>.</p>
+
+<h2>3. Bilgileri Kullanma Amaçlarımız</h2>
+<p>Yukarıdaki çok oyunculu veri yalnızca oda kurmak ve odaya katılmak, oyuncuları bağlamak ve eşleştirmek, bilgisayar kontrollü rakiplerin zorluğunu ayarlamak, çevrim içi maçları yürütmek ve dereceli liderlik tablosunu tutmak için kullanılır. Reklam ya da profilleme için kullanılmaz ve satılmaz.</p>
+<p>Satın alma verisi yalnızca fiyatları göstermek, satın almaları tamamlayıp teslim etmek, bir satın almanın iki kez teslim edilmesini önlemek ve mağazanın çalışmasını sağlamak için kullanılır. Unity'nin açıkladığına göre Unity In-App Purchasing'in işlediği veri, satın alma bileşeninin nasıl kullanıldığı ve nasıl çalıştığına dair analiz için de kullanılır. Reklam için kullanılmaz.</p>
+<p><strong>Hukuki sebepler.</strong> Çok oyunculu oyun, liderlik tablosu ve satın almalar, Oyunu ve satın aldıklarınızı sunmak için gerekli olduğundan işlenir (KVKK m. 5/2-c; GDPR m. 6/1-b). Çökme raporları ve dolandırıcılığın önlenmesi, çalışan ve adil bir oyun için meşru menfaatimize dayanır (KVKK m. 5/2-f; GDPR m. 6/1-f). Oynanış analitiği (bölüm 3b) yalnızca açık rızanızla gönderilir (KVKK m. 5/1; GDPR m. 6/1-a); rızanızı her zaman geri alabilirsiniz.</p>
+
+<h2>3a. Çökme Raporları</h2>
+<p>Oyun çöker ya da bir hatayla karşılaşırsa, sorunu düzeltebilmemiz için Unity Cloud Diagnostics'e bir çökme raporu gönderilir. Rapor hatayı ve hatanın Oyunun kodunda nerede oluştuğunu, cihaz modelini, işletim sistemi sürümünü ve Oyun sürümünü içerir. Adınızı, e-posta adresinizi, kişilerinizi ya da konumunuzu içermez ve reklam için kullanılmaz.</p>
+
+<h2>3b. Oynanış Analitiği (yalnızca onayınızla)</h2>
+<p>Ana menüye ilk geldiğinizde Oyun, oynanış verisine izin verip vermediğinizi sorar. "No thanks" derseniz hiçbir analitik veri gönderilmez ve Oyun analitik için Unity'ye bağlanmaz. Yalnızca "Allow" derseniz Oyun Unity Analytics'e şunları gönderir:</p>
+<ul>
+  <li>Oturum verisi: Oyunun açılıp kapandığı zaman ve oturum süresi.</li>
+  <li>Oynanış olayları: maçın başlaması ve bitmesi (mod, pilot, arena, oyuncu sayısı, maç süresi, öldürmeler ve boss öldürmeleri), erken bırakılan maçlar, açılan ekranlar ve uygulama içi satın almalar (yalnızca ürün adı).</li>
+  <li>Unity Analytics SDK'sının topladığı cihaz verisi: cihaz modeli, işletim sistemi sürümü, dil, IP adresinizden çıkarılan ülke, uygulama sürümü ve bir kurulum tanımlayıcısı.</li>
+</ul>
+<p>Bu veri adınıza ya da Google hesabınıza değil, rastgele bir kurulum tanımlayıcısına ve çevrim içi oynadıysanız rastgele Unity oyuncu kimliğinize (bölüm 1) bağlıdır. Yalnızca Oyunun nasıl oynandığını anlamak ve geliştirmek için kullanılır. Reklam için kullanılmaz ve satılmaz. Seçiminizi istediğiniz zaman <em>Settings &rarr; Graphics &rarr; Analytics</em> bölümünden değiştirebilirsiniz.</p>
+
+<h2>3c. Destek E-postaları</h2>
+<p><em>Settings &rarr; Graphics &rarr; Support</em> bölümünde <em>Send feedback</em>'e dokunursanız e-posta uygulamanız, sorunları tekrarlayabilmemiz için cihaz modelinizi ve Android sürümünüzü içeren, bize yazılmış bir mesajla açılır. Göndermeden önce bunları düzenleyebilir ya da silebilirsiniz. E-postanızı yalnızca size cevap vermek için kullanırız ve gerekmediğinde sileriz.</p>
+
+<p><strong>Yerel bildirimler.</strong> Oyun cihazınızda planlanan hatırlatmalar gösterebilir (örneğin bir sandığın kilidi açıldığında, yeni günlük görevler geldiğinde ya da iki gündür oynamadığınızda). Bunlar cihazın kendisinde oluşturulur; bunun için bize ya da bir sunucuya veri gönderilmez. <em>Settings &rarr; Graphics &rarr; Notifications</em> bölümünden ya da Android bildirim ayarlarından kapatabilirsiniz.</p>
+
+<h2>4. Üçüncü Taraf Hizmetler</h2>
+<ul>
+  <li><strong>Unity Gaming Services</strong> (Unity Technologies): çevrim içi çok oyunculu oyun için Authentication, Lobby ve Relay; dereceli Duel tablosu için Leaderboards; mağaza için In-App Purchasing; çökme raporları için Cloud Diagnostics ve oynanış analitiği için Analytics (yalnızca onayınızla). Bkz. <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">Unity Game Player and App User Privacy Policy</a>.</li>
+  <li><strong>Google Play</strong> (Google): uygulama dağıtımı, uygulama içi güncellemeler, uygulama içi değerlendirme istekleri ve ödeme işleme (Google Play Faturalandırma). Satın almalarınız Google Play sipariş geçmişinizde görünür. Bkz. <a href="https://policies.google.com/privacy">Google Gizlilik Politikası</a>.</li>
+</ul>
+
+<h2>5. Reklam, Analitik ve Satın Almalar</h2>
+<p>Oyun reklam göstermez, reklam SDK'sı içermez ve reklam kimliğini kullanmaz. Google Play üzerinden gerçek parayla isteğe bağlı satın almalar sunar (bkz. bölüm 1). Tek analitikler yukarıda anlatılan çökme raporları, Unity In-App Purchasing'in işlediği satın alma, tanılama ve performans verileri ve yalnızca izin verirseniz gönderilen bölüm 3b'deki oynanış analitiğidir. İleride reklam eklenirse bu politika, o güncelleme yayınlanmadan önce güncellenir.</p>
+
+<h2>6. Verilerin Paylaşılması</h2>
+<p>Bilgilerinizi satmaz ya da paylaşmayız. Çok oyunculu ve satın alma verilerini Unity yalnızca bu hizmetleri sunmak için işler; ödemeleri Google işler. Odanızdaki diğer oyuncular seçtiğiniz pilotu ve oyun içi hareketlerinizi görür ve cihazları bölüm 1'deki oda verisini (puanlarınız dahil) alır; dereceli liderlik tablosunu açan oyuncular tablodaki adları, puanları ve pilotları görür.</p>
+<p><strong>Yurt dışına aktarım.</strong> Unity ve Google verileri Türkiye dışındaki, Avrupa Ekonomik Alanı dışında da olabilen sunucularda (ABD dahil) işler. Bu aktarımlar, uygulanabildiği yerde Avrupa Komisyonu Standart Sözleşme Maddelerini içeren sağlayıcı veri koruma şartlarına göre yapılır.</p>
+
+<h2>7. Çocukların Gizliliği</h2>
+<p>Oyun 13 yaşından küçük çocuklara yönelik değildir ve çocuklardan bilerek kişisel bilgi toplamayız. Ülkenizdeki dijital rıza yaşının (ülkeye göre 13 ile 16 arası) altındaysanız oynanış analitiğine izin vermeden önce ebeveyninize ya da vasinize danışın.</p>
+
+<h2>8. Saklama ve Silme</h2>
+<ul>
+  <li>Oda verisi yalnızca oda açık olduğu sürece vardır.</li>
+  <li>Oyuncu kimliğini Unity kendi gizlilik politikasına göre saklar. Uygulama verilerini temizlemek ya da Oyunu kaldırmak onu cihazınızdan siler ve bir dahaki sefere yeni bir kimlik oluşturulur; Android Oyunun verisini cihaz yedeğinizden geri getirirse bu geçerli olmaz (bkz. bölüm 2).</li>
+  <li>Dereceli liderlik kayıtları (oyuncu adı, puan ve pilot), silinmesini istemediğiniz sürece tablo var olduğu sürece saklanır.</li>
+  <li>Çökme raporları adınızı ya da bir hesabı içermez ve Unity Cloud Diagnostics'in kendi saklama ayarlarına göre tutulur.</li>
+  <li>Satın alma kayıtlarını Google, Google Play sipariş geçmişinizde kendi politikalarına göre saklar. Ödeme bilgilerinizi göremeyiz ve sipariş geçmişinizi silemeyiz.</li>
+  <li>Unity In-App Purchasing'in işlediği veriyi Unity kendi gizlilik politikasına göre saklar.</li>
+  <li>Oynanış analitiği (bölüm 3b) Unity Analytics'in gizlilik politikasına göre saklanır. <em>Settings &rarr; Graphics &rarr; Analytics</em> bölümünden istediğiniz zaman durdurabilir, aynı yerdeki <em>Delete my data</em> ile tanımlayıcınız altında toplanan analitik verinin silinmesini Unity'den isteyebilirsiniz.</li>
+</ul>
+
+<h3 id="delete-data">Verilerinizin silinmesini isteme (Static Squad, geliştirici Metehan Hanedan)</h3>
+<ol>
+  <li>Dereceli Duel oynadıysanız Oyunu açıp <strong>Game Modes › Duel 1v1 › Leaderboard</strong> bölümüne gidin. <strong>"Shown as"</strong> altında gösterilen adı not edin.</li>
+  <li><a href="mailto:veyraxis.studio@gmail.com">veyraxis.studio@gmail.com</a> adresine <strong>"Static Squad data deletion"</strong> konulu bir e-posta gönderin. Varsa o adı ekleyin. Başka kişisel bilgi göndermeniz gerekmez.</li>
+  <li>Liderlik kaydınızı ve Unity Gaming Services'teki oyuncu kimliğinize bağlı verileri 30 gün içinde siler ve onaylamak için cevap veririz.</li>
+</ol>
+<p>Silinenler: liderlik kaydı (ad, puan, pilot) ve ona bağlı Unity Authentication oyuncu kaydı. Kendimizin silemedikleri: Google hesabınızdan yönettiğiniz Google Play sipariş geçmişiniz; size bağlanamayan, Unity'nin saklama ayarlarına göre kalan anonim çökme raporları; ve Unity In-App Purchasing'in işlediği veriler (bunlar için talebinizi, bir silme yolu varsa Unity'ye iletiriz; Unity'ye gizlilik politikasında anlatıldığı gibi doğrudan da başvurabilirsiniz). Oyun ilerlemeniz bizde değil cihazınızdadır; uygulama verilerini temizleyerek ya da Oyunu kaldırarak istediğiniz zaman kendiniz silebilirsiniz. Android cihaz yedeklemesi açıksa kendi Google hesabı yedeğinizde de bir kopya olabilir (bkz. bölüm 2); bunu Google hesabı ayarlarınızdan yönetirsiniz.</p>
+
+<h2>9. İnternet Bağlantısı</h2>
+<p>Çevrim içi çok oyunculu oyun, dereceli liderlik tablosu ve mağaza (fiyatlar ve satın almalar) için internet bağlantısı gerekir. Tek oyunculu modlar çevrim dışı çalışır.</p>
+
+<h2>10. Veri Güvenliği</h2>
+<p>Unity Gaming Services ve Google Play bağlantıları aktarım sırasında şifrelenir.</p>
+
+<h2>11. Haklarınız</h2>
+<p>KVKK'nın 11. maddesi ve AB/Birleşik Krallık GDPR'ı dahil olmak üzere, yaşadığınız yere göre: verilerinizin işlenip işlenmediğini öğrenme, bir kopyasını alma, düzeltilmesini ya da silinmesini isteme, işlenmesini kısıtlama ya da itiraz etme ve verdiğiniz rızayı her zaman geri alma haklarına sahipsiniz. Gizlilik yasası olan ABD eyaletlerinde yaşayanların da benzer hakları vardır; kişisel bilgi satmayız. Bu hakları kullanmak için bize e-posta gönderin (varsa liderlik adınızı ekleyin). Ayrıca bir veri koruma kurumuna şikâyette bulunabilirsiniz: Türkiye'de Kişisel Verileri Koruma Kurumu (<a href="https://www.kvkk.gov.tr">kvkk.gov.tr</a>), AB/Birleşik Krallık'ta ülkenizdeki kurum.</p>
+
+<h2>12. İletişim</h2>
+<p>Geliştirici: Veyraxis Studio (Metehan Hanedan), Türkiye<br>E-posta: <a href="mailto:veyraxis.studio@gmail.com">veyraxis.studio@gmail.com</a></p>
+
+<h2>13. Değişiklikler</h2>
+<p>Bu politika değişirse güncel sürüm bu sayfada yeni bir "Son güncelleme" tarihiyle yayınlanır.</p>
+
+</body>
+</html>
