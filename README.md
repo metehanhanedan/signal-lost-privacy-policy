@@ -16,9 +16,10 @@ The game uses third-party services such as:
 * Unity Gaming Services (Authentication, Lobby, Relay) for online multiplayer
 * Unity In-App Purchasing and Google Play Billing for optional purchases
 * Google Play Services
+* Meta (Facebook) SDK for ad measurement, only with the player's consent
 
 ## 📬 Contact
 
 For any questions regarding this privacy policy:
 
-Email: [veyraxis.studio@gmail.com](mailto:veyraxis.studio@gmail.com)
+Email: [metehanhanedan@gmail.com](mailto:metehanhanedan@gmail.com)
